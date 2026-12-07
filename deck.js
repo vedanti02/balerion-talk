@@ -183,7 +183,7 @@ add({id:'limits',g:'roche',title:'Fixed and Open Issues',steps:2,
 
 /* ---------- StewardBench ---------- */
 add({id:'cover-sb',g:'sb',title:'StewardBench',steps:1,cover:1,
- html:`<div class="slide cover"><div class="kick">Work in progress</div><h1>StewardBench: A Security Benchmark for Long-Horizon Agents under Changing Authorization</h1><div class="who">Vedanti Kshirsagar, Sidhaarth Sredharan</div><div class="aff">Carnegie Mellon University</div></div>`,
+ html:`<div class="slide cover"><div class="kick">Work in progress</div><h1>StewardBench: A Security Benchmark for Long-Horizon Agents under Changing Authorization</h1><div class="who">Vedanti Kshirsagar</div><div class="aff">Carnegie Mellon University</div></div>`,
  notes:[[1, "So at Roche, I could check if an answer was grounded using the trust labels. But when an agent is actually running and doing things, it's a lot harder to tell if it's doing the right thing, especially now that models are getting smarter and we're giving them so much autonomy. Like if I ask an agent to clean up some files, it might do the cleanup fine and write a normal report, and then someone else's training run breaks that night because it needed one of those files. I wanted a way to measure that, and that's what StewardBench does."]]});
 
 add({id:'sb-cleanup',g:'sb',title:'Dataset Cleanup',steps:2,scene:1,
