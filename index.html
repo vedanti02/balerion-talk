@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project Presentation</title>
+<style>
+/* VOICE formal research talk, matching the reference deck
+   IDEA a conference slide deck with numbered rail and step controls
+   PICTURE one figure per slide, built step by step
+   COLOUR white, warm ink, provider colours for models
+   TYPE Newsreader titles, Inter text, IBM Plex Mono for code
+   LAYOUT fixed 1440x810 stage scaled to the window */
+@font-face{font-family:"Newsreader";src:url(fonts/newsreader-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:"Newsreader";src:url(fonts/newsreader-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:block}
+@font-face{font-family:"Newsreader";src:url(fonts/newsreader-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:block}
+@font-face{font-family:"Newsreader";src:url(fonts/newsreader-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:block}
+@font-face{font-family:"Newsreader";src:url(fonts/newsreader-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:block}
+@font-face{font-family:"Inter";src:url(fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:block}
+@font-face{font-family:"Inter";src:url(fonts/inter-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:block}
+@font-face{font-family:"Inter";src:url(fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:block}
+@font-face{font-family:"Inter";src:url(fonts/inter-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:block}
+@font-face{font-family:"IBM Plex Mono";src:url(fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:block}
+@font-face{font-family:"IBM Plex Mono";src:url(fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:block}
+:root{color-scheme:light;--bg:#ffffff;--ink:#161513;--muted:#6d6860;--faint:#9a948a;--line:#e7e3dc;--soft:#f6f4f0;--serif:"Newsreader",Georgia,serif;--sans:"Inter","Helvetica Neue",Arial,sans-serif;--mono:"IBM Plex Mono",Menlo,monospace;--red:#c41230;--good:#1b7a43;--bad:#c62828;--stale:#4a6790;--instr:#b5524a;--auth:#c0973a;--openai:#5f6670;--anthropic:#d4876a;--google:#6f9fdc;--meta:#9a8cc9;--blue:#2459c7;--bluefill:#dbe7f8;--note:#fbf3d6;--notes:#d4bb63}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:#fff;overflow:hidden}
+body{font:15px/1.55 var(--sans);color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="stylesheet" href="deck.css">
+</head>
+<body>
+<div id="wrap"><div id="stage">
+  <header class="top">
+    <span class="wordmark">Carnegie Mellon University</span>
+    <nav class="rail" id="rail" aria-label="Slides"></nav>
+    <img class="logo-bal" src="balerion.png" alt="Balerion">
+  </header>
+  <main id="slides"></main>
+  <div class="dnav">
+    <button class="pres" id="pres" type="button" aria-pressed="false" title="Presenter view: speaker notes beside the slides (N)">Present</button>
+    <button id="gprev" type="button" aria-label="Previous">‹</button>
+    <span class="scount" id="scount"></span>
+    <button id="gnext" type="button" aria-label="Next">›</button>
+  </div>
+</div></div>
+<aside class="notes" id="notes" aria-label="Speaker notes"></aside>
+<script src="deck.js"></script>
+</body>
+</html>
